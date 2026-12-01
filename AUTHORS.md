@@ -1,14 +1,9 @@
-# Authors
+# Authors — muse-bridge
 
-muse-bridge implements the
-[SHAPER OS V1.15 Meta Muse cognition-bridge intent](https://github.com/xavdp-pro/SHAPER-OS-V1.15/blob/main/docs/intents/cognition-bridge-meta-muse.md).
+**Xavier de Poorter** ([@xavdp-pro](https://github.com/xavdp-pro)) — sole author,
+copyright owner, system architect, and maintainer.
 
-## Architect and operator
+## Instrumental Tooling (Non-Authors)
 
-**Xavier De Poorter** ([@xavdp-pro](https://github.com/xavdp-pro)): intent, contract, decisions.
-
-## Agents
-
-| Agent | Contribution |
-| :--- | :--- |
-| Cursor Composer | Initial standalone bridge from V1.15 intent and cursor-bridge shape |
+AI coding agents were operated strictly as assistive instruments under human
+direction and hold zero copyright or co-authorship status.
