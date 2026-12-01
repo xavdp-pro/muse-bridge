@@ -81,7 +81,16 @@ BRIDGE_MUSE_STUB=1 MUSE_MODEL=stub/engine npm test
 
 ## License
 
-CC-BY-SA-4.0 — see [LICENSE](LICENSE) and [AUTHORS](AUTHORS.md).
+[Apache-2.0](LICENSE) — see [NOTICE](NOTICE.md) and [AUTHORS](AUTHORS.md).
+
+## Intention, capability and source ownership
+
+Read [INTENT](INTENT.md) for the owned purpose, capability distinctions and shared
+source route. Technical endpoints and launch recipes below/above identify the
+implementation interface; current runtime observations belong to the distinct
+private `muse-bridge-lab` companion. Inference, acting, attachment, workspace and
+resume support are negotiated independently; transport compatibility grants
+no additional authority.
 
 ## Dedication
 
